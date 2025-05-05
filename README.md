@@ -24,14 +24,12 @@ Install Doxygen and Graphviz:
   ```bash
   sudo apt-get install doxygen graphviz
   ```
-
 - **macOS:**
   ```bash
   brew install doxygen graphviz
   ```
-
 - **Windows:**
-  Download and install [Doxygen](https://www.doxygen.nl/download.html) and [Graphviz](https://graphviz.org/download/)
+  Download and install [Doxygen](https://www.doxygen.nl/download) and [Graphviz](https://graphviz.org/download/)
 
 ### Building
 
@@ -42,12 +40,10 @@ To build the documentation:
    cd docs
    doxygen Doxyfile
    ```
-
 2. Build the Sphinx documentation:
    ```bash
    sphinx-build -b html . _build/html
    ```
-
 3. View the documentation by opening `_build/html/index.html` in your browser
 
 ## Documentation Structure

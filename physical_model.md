@@ -1,7 +1,11 @@
 # NV Center Physical Model
+
 *Authored by Leon Kaiser*
 
 ## Quantum Physics of NV Centers
+
+> * [Electronic Structure](#electronic-structure)
+> * [Key Physical Interactions](#key-physical-interactions)
 
 The Nitrogen-Vacancy (NV) center in diamond is a point defect consisting of a substitutional nitrogen atom adjacent to a vacancy in the carbon lattice. NV centers exist in different charge states, with the negatively charged state (NV-) being particularly interesting for quantum applications due to its electronic structure and optical properties.
 
@@ -10,11 +14,8 @@ The Nitrogen-Vacancy (NV) center in diamond is a point defect consisting of a su
 The NV- center has a spin-1 ground state (³A₂) with three spin sublevels (ms = 0, ±1) that can be manipulated using microwave radiation. The key properties that make NV centers valuable for quantum applications include:
 
 1. **Zero-Field Splitting (ZFS)**: Even in the absence of an external magnetic field, the ms = ±1 states are separated from the ms = 0 state by approximately 2.87 GHz due to the electronic structure and crystal field.
-
 2. **Zeeman Effect**: When an external magnetic field is applied, the energy levels of the ms = ±1 states split according to their interaction with the field. The splitting is proportional to the field strength.
-
 3. **Optical Properties**: The NV center can be optically excited using green light (typically 532 nm), causing a transition to the excited state (³E). The subsequent relaxation back to the ground state is spin-dependent, allowing for optical initialization and readout of the spin state.
-
 4. **Long Coherence Times**: The spin states of the NV center can have long coherence times (up to milliseconds at room temperature), making them suitable for quantum information processing.
 
 ### Key Physical Interactions
@@ -32,7 +33,7 @@ The full Hamiltonian of the NV center includes several terms:
 
 Our `PhysicalNVModel` class provides a comprehensive simulation of NV center physics, including all these interactions and the dynamics they induce.
 
-```
+```default
 @file physical_model.py
 @brief Quantum physical model of NV center in diamond
 
@@ -45,7 +46,7 @@ properties, interactions with external fields, and optical dynamics.
 
 The `PhysicalNVModel` class is the core implementation of the NV center physics simulation.
 
-```
+```default
 @class PhysicalNVModel
 @brief Comprehensive physical model of NV centers in diamond
 
@@ -66,7 +67,7 @@ and laser excitation. It handles:
 
 #### Hamiltonian Construction
 
-```
+```default
 @method _update_hamiltonian
 @brief Update Hamiltonian based on current physical parameters
        
@@ -175,7 +176,7 @@ def _update_hamiltonian(self):
 
 #### Quantum Decoherence
 
-```
+```default
 @method _get_c_ops
 @brief Get collapse operators for quantum decoherence processes
        
@@ -284,7 +285,7 @@ def _get_c_ops(self):
 
 #### Adaptive Timestep Algorithm
 
-```
+```default
 @method _get_optimal_timestep
 @brief Calculate the optimal timestep for accurate quantum evolution
        
@@ -402,7 +403,7 @@ def _get_optimal_timestep(self, desired_accuracy=1e-6):
 
 #### State Evolution
 
-```
+```default
 @method evolve
 @brief Evolve the quantum state for a specified duration
        
@@ -509,7 +510,7 @@ def evolve(self, dt):
 
 ## Error Handling
 
-```
+```default
 @class SimOSImportError
 @brief Error raised when SimOS cannot be imported or initialized properly
 
@@ -578,7 +579,7 @@ class HamiltonianError(PhysicalModelError):
 The simulator provides implementations of standard NV center experiments:
 
 - Rabi oscillations (coherent spin control)
-- Ramsey interferometry (measure T2*)
+- Ramsey interferometry (measure T2\*)
 - Spin echo (measure T2)
 - ODMR spectroscopy (optically detected magnetic resonance)
 - T1 relaxometry
