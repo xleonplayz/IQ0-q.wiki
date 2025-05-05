@@ -1,12 +1,18 @@
 ### Documentation
 
 * [Home](Home)
-* [Module Overview](index)
-* [Physical Model](physical_model)
-* [API Reference](api_reference)
+* [Module Overview](Module-Overview)
+* [Physical Model](Physical-Model)
+* [API Reference](API-Reference)
 
-### Examples
+### Getting Started
 
-* [Basic Usage](physical_model#basic-usage)
-* [Configuration](physical_model#configuration)
-* [Advanced Examples](physical_model#advanced-examples)
+* [Installation & Setup](Installation-&-Setup)
+* [Quick Start Guide](Quick-Start-Guide)
+* [Configuration](Configuration)
+
+### Development
+
+* [Contributing](Contributing)
+* [Code Style](Code-Style)
+* [Testing](Testing)
