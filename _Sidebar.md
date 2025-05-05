@@ -1,3 +1,5 @@
+# _Sidebar
+
 ### Documentation
 
 * [Home](Home)
@@ -7,7 +9,7 @@
 
 ### Getting Started
 
-* [Installation & Setup](Installation-&-Setup)
+* [Installation and Setup](Installation-and-Setup)
 * [Quick Start Guide](Quick-Start-Guide)
 * [Configuration](Configuration)
 

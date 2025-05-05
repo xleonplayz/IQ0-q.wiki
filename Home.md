@@ -12,7 +12,7 @@ Welcome to the documentation for the SimOS NV Simulator, a comprehensive quantum
 
 ## Getting Started
 
-- [Installation & Setup](Installation-&-Setup)
+- [Installation and Setup](Installation-and-Setup)
 - [Quick Start Guide](Quick-Start-Guide)
 - [Configuration](Configuration)
 
